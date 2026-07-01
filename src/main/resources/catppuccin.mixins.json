@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "package": "me.pindour.catppuccin.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "RenderSystemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "meteorclient.FontsMixin",
+    "meteorclient.GuiRendererAccessor",
+    "meteorclient.GuiRendererMixin",
+    "meteorclient.GuiRenderOperationAccessor",
+    "meteorclient.MeteorWidgetMixin",
+    "meteorclient.TabMixin",
+    "meteorclient.TextOperationAccessor",
+    "meteorclient.WBrightnessQuadMixin",
+    "meteorclient.WHueQuadMixin",
+    "meteorclient.WContainerMixin",
+    "meteorclient.WDropdownMixin",
+    "meteorclient.WHeaderMixin",
+    "meteorclient.WSliderAccessor",
+    "meteorclient.WSliderMixin",
+    "meteorclient.WTextBoxMixin",
+    "meteorclient.WViewMixin",
+    "meteorclient.WWidgetMixin"
+  ]
+}
